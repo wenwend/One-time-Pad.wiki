@@ -1,6 +1,8 @@
-Welcome to the One-time-Pad wiki! Primary reference on One-Time Pads ([OTP](https://en.wikipedia.org/wiki/One-time_pad))
+Welcome to the One-time-Pad wiki! 
 
-# Definition:
+## Definition:
+
+Primary reference on One-Time Pads ([OTP](https://en.wikipedia.org/wiki/One-time_pad))
 
 Plaintext is the term for the information that you wish to encrypt and protect. It is human readable.
 
